@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (used after splash) -->
+    <style name="Theme.WellnessHabitLog" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!--
+      Splash activity theme: sets the window background to the Wellora
+      brand green so the system-drawn splash matches before Compose renders.
+      This eliminates the white flash between launch and the Compose splash.
+    -->
+    <style name="Theme.WellnessHabitLog.Splash" parent="Theme.WellnessHabitLog">
+        <item name="android:windowBackground">@color/ic_launcher_background</item>
+        <item name="android:statusBarColor">@color/ic_launcher_background</item>
+        <item name="android:navigationBarColor">@color/ic_launcher_background</item>
+    </style>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive Launcher Icon (API 26+)
+  - background: solid Wellora green (#1A6B35)
+  - foreground: Wellora logo PNG with safe-zone padding baked in
+  The system applies the device's mask shape (circle, squircle, etc.)
+  Only the central 66/108 dp circle is guaranteed visible on all devices.
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_launcher_background"/>
+    <foreground android:drawable="@mipmap/ic_launcher_foreground"/>
+</adaptive-icon>
